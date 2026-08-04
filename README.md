@@ -40,24 +40,6 @@
 
 ---
 
-## 📈 Estadísticas de GitHub
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-  
-  <h3>📊 Resumen</h3>
-  
-  <a href="https://github.com/IngCristianGonzalez">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=IngCristianGonzalez&theme=2077" height="150em" />
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IngCristianGonzalez&theme=2077" height="150em" />
-  </a>
-  
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-  
-
-
----
-
 ## 🎯 Actualmente
 
 - 🔭 Profundizando en **Java y microservicios** y **Arquitectura de Software**
